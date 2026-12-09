@@ -1,0 +1,45 @@
+name: Something went wrong
+description: A transfer failed, the app misbehaved, or something was confusing.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing PandoraBox. **Please don't include sharing codes, file names, IP addresses or anything private.** This page is public.
+  - type: input
+    id: version
+    attributes:
+      label: PandoraBox version
+      description: Shown at the bottom of the app window.
+      placeholder: "0.9.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version
+      options: ["Windows 11", "Windows 10", "Other"]
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Were you sending or receiving?
+      options: ["Sending", "Receiving", "Neither (installing, updating, settings)"]
+  - type: dropdown
+    id: path
+    attributes:
+      label: Connection shown in the app
+      options: ["Direct", "Same network (LAN)", "Relayed", "Didn't get that far", "Don't know"]
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what you saw. Error messages from the app help a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: network
+    attributes:
+      label: Networks (optional)
+      description: "For example: home Wi-Fi to office network, phone hotspot, VPN on."
