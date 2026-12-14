@@ -1,6 +1,6 @@
 # PandoraBox
 
-**Send files and folders straight from one computer to another, end-to-end encrypted.** No account, no upload to a cloud, no size limit.
+**Send files and folders straight from one computer to another, end-to-end encrypted.** No account, no upload to a cloud.
 
 PandoraBox is in **beta** for Windows 10 and 11. Linux and macOS come later.
 
@@ -10,15 +10,15 @@ PandoraBox is in **beta** for Windows 10 and 11. Linux and macOS come later.
 
 ## How it works
 
-1. **Send:** choose files or folders (or drop them on the window) and click **Create code**. You get a short code such as `4821-apple-river-stone`, and a QR code.
-2. **Tell the other person the code** in any way you like: say it, text it, show the QR code.
-3. **Receive:** they type the code into PandoraBox on their computer.
-4. **Check and allow:** both screens show the same short verification number. If they match, the sender clicks **Allow** and the receiver sees the list of files and clicks **Accept**.
-5. The files go **directly between the two computers**. If a direct connection is impossible (some company or mobile networks), an encrypted relay passes the data along without being able to read it.
+1. **Send:** choose files or folders (or drop them on the window) and click **Create key**. You get a short key such as `4821-apple-river-stone`, and a QR code.
+2. **Give the other person the key** in any way you like: say it, text it, show the QR code.
+3. **Receive:** they type the key into PandoraBox on their computer.
+4. **Check and allow:** both screens show the same short verification number. If they match, the sender clicks **Numbers match, allow** and the receiver sees the list of files and clicks **Accept and save**.
+5. The files go **directly between the two computers**. If a direct connection is impossible (some company or mobile networks), an encrypted relay passes the data along without being able to read it. A transfer through the relay is limited to about 10 GB; direct transfers have no limit.
 
 ## Features
 
-- **Files and whole folders**, any size, any number. Folder structure is kept.
+- **Files and whole folders**, any number, and any size when the connection is direct. Folder structure is kept.
 - **End-to-end encryption** with keys that only the two devices have. Nothing readable passes through any server.
 - **Every piece is checked.** Each chunk and then each whole file is verified before it is saved, so a file that arrives is exactly the file that was sent.
 - **Resumes after interruptions.** A dropped connection, a sleeping laptop or a closed app: the transfer continues where it stopped, for up to 24 hours.
@@ -29,9 +29,9 @@ PandoraBox is in **beta** for Windows 10 and 11. Linux and macOS come later.
 
 ## Why it is private
 
-- **The code's words never leave your computer.** Both apps use them to agree on a secret key. Our server only sees the number at the start of the code, which is useless without the words.
-- **One guess only.** A wrong code ends the attempt for good, so nobody can try codes until one works. Each code works once.
-- **The server only introduces the two computers.** It never sees file names, sizes, contents, the code's words or any key, and it keeps nothing after the introduction.
+- **The key's words never leave your computer.** Both apps use them to agree on a secret that encrypts everything. Our server only sees the number at the start of the key, which is useless without the words.
+- **One guess only.** A wrong key ends the attempt for good, so nobody can try keys until one works. Each key works once.
+- **The server only introduces the two computers.** It never sees file names, sizes, contents, the key's words or the encryption secret, and it keeps nothing after the introduction.
 - **No accounts, no tracking, no ads.** The app sends no usage data. See the [privacy notice](PRIVACY.md).
 
 ## System requirements
@@ -79,7 +79,7 @@ PandoraBox checks this page for a new version shortly after it starts and then e
 
 This is a beta, and your feedback shapes it.
 
-- **Something went wrong or could be better?** [Open an issue](../../issues/new/choose). Please don't include your sharing codes, file names or anything private.
+- **Something went wrong or could be better?** [Open an issue](../../issues/new/choose). Please don't include your sharing keys, file names or anything private.
 - **Found a security problem?** Please report it privately, not in an issue: see [SECURITY.md](SECURITY.md).
 
 ## Licence
